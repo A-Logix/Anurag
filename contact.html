@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Anurag Sagar</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <button id="themeToggle" class="theme-btn">🌙</button>
+
+    <header class="navbar">
+
+        <div class="logo">AS</div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="resume.html">Resume</a>
+            <a href="register.html">Register</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+    </header>
+
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <span class="tag">📞 Get In Touch</span>
+
+            <h1>Contact Me</h1>
+
+            <p>
+                Have a project, opportunity, or question?
+                Feel free to contact me.
+            </p>
+
+        </div>
+
+        <div class="hero-circle">
+            📩
+        </div>
+
+    </section>
+
+    <section class="section">
+
+        <h2>Contact Information</h2>
+
+        <div class="stats">
+
+            <div class="card">
+                <h3>📧 Email</h3>
+                <p>anuragsagar810229@gmail.com</p>
+            </div>
+
+            <div class="card">
+                <h3>📱 Phone</h3>
+                <p>+91 9304XXXXXX</p>
+            </div>
+
+            <div class="card">
+                <h3>📍 Location</h3>
+                <p>Bihar, India</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="section">
+
+        <h2>Send a Message</h2>
+
+        <div class="card">
+
+            <form class="contact-form">
+
+                <input type="text"
+                    placeholder="Your Name"
+                    required>
+
+                <input type="email"
+                    placeholder="Your Email"
+                    required>
+
+                <input type="text"
+                    placeholder="Subject">
+
+                <textarea
+                    rows="6"
+                    placeholder="Write your message..."
+                    required></textarea>
+
+                <button type="submit"
+                    class="btn primary">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- Font Awesome Icons -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+<section class="section">
+
+    <h2>Connect With Me</h2>
+
+    <div class="skills social-links">
+
+        <!-- GitHub -->
+        <a href="https://github.com/YOUR_USERNAME"
+           target="_blank"
+           class="card social-card github">
+            <i class="fab fa-github"></i>
+            <span>GitHub</span>
+        </a>
+
+        <!-- LinkedIn -->
+        <a href="https://www.linkedin.com/in/YOUR_USERNAME/"
+           target="_blank"
+           class="card social-card linkedin">
+            <i class="fab fa-linkedin"></i>
+            <span>LinkedIn</span>
+        </a>
+
+        <!-- Instagram -->
+        <a href="https://instagram.com/YOUR_USERNAME"
+           target="_blank"
+           class="card social-card instagram">
+            <i class="fab fa-instagram"></i>
+            <span>Instagram</span>
+        </a>
+
+        <!-- YouTube -->
+        <a href="https://www.youtube.com/@YOUR_USERNAME"
+           target="_blank"
+           class="card social-card youtube">
+            <i class="fab fa-youtube"></i>
+            <span>YouTube</span>
+        </a>
+
+        <!-- X (Twitter) -->
+        <a href="https://x.com/YOUR_USERNAME"
+           target="_blank"
+           class="card social-card twitter">
+            <i class="fab fa-x-twitter"></i>
+            <span>X</span>
+        </a>
+
+        <!-- Facebook -->
+        <a href="https://facebook.com/YOUR_USERNAME"
+           target="_blank"
+           class="card social-card facebook">
+            <i class="fab fa-facebook"></i>
+            <span>Facebook</span>
+        </a>
+
+        <!-- Discord -->
+        <a href="https://discord.gg/YOUR_INVITE"
+           target="_blank"
+           class="card social-card discord">
+            <i class="fab fa-discord"></i>
+            <span>Discord</span>
+        </a>
+
+        <!-- Gmail -->
+        <a href="mailto:anuragsagar810229@gmail.com"
+           class="card social-card gmail">
+            <i class="fas fa-envelope"></i>
+            <span>Email</span>
+        </a>
+
+    </div>
+
+</section>
+
+    <footer>
+        © 2026 Anurag Sagar | Made with ❤️
+    </footer>
+
+    <script>
+        document.querySelector(".contact-form")
+        .addEventListener("submit", function(e) {
+
+            e.preventDefault();
+
+            alert("✅ Message Sent Successfully!");
+
+            this.reset();
+
+        });
+    </script>
+
+    <script src="js/script.js"></script>
+
+</body>
+
+</html>

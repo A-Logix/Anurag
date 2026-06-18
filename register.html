@@ -1,0 +1,124 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Anurag Sagar</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<button id="themeToggle" class="theme-btn">🌙</button>
+
+<header class="navbar">
+
+    <div class="logo">AS</div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="resume.html">Resume</a>
+        <a href="register.html">Register</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+
+</header>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="tag">📝 Join Us</span>
+
+        <h1>Registration Form</h1>
+
+        <p>
+            Fill out the form below to register.
+        </p>
+
+    </div>
+
+    <div class="hero-circle">
+        📝
+    </div>
+
+</section>
+
+<section class="section">
+
+    <div class="card">
+
+        <form id="registrationForm" class="contact-form">
+
+            <input type="text"
+                placeholder="👤 Full Name"
+                required>
+
+            <input type="email"
+                placeholder="📧 Email Address"
+                required>
+
+            <input type="password"
+                placeholder="🔒 Password"
+                required>
+
+            <input type="tel"
+                placeholder="📱 Phone Number">
+
+            <input type="date">
+
+            <select>
+                <option>Select Course</option>
+                <option>Diploma</option>
+                <option>B.Tech</option>
+                <option>BCA</option>
+                <option>MCA</option>
+                <option>Web Development</option>
+            </select>
+
+            <textarea
+                rows="5"
+                placeholder="🏠 Address">
+            </textarea>
+
+            <input type="file">
+
+            <label>
+                <input type="checkbox" required>
+                I agree to Terms & Conditions
+            </label>
+
+            <button type="submit"
+                class="btn primary">
+
+                Register Now
+
+            </button>
+
+        </form>
+
+    </div>
+
+</section>
+
+<footer>
+    © 2026 Anurag Sagar | Made with ❤️
+</footer>
+
+<script src="js/script.js"></script>
+
+<script>
+document
+.getElementById("registrationForm")
+.addEventListener("submit", function(e){
+
+    e.preventDefault();
+
+    alert("✅ Registration Successful!");
+
+    this.reset();
+
+});
+</script>
+
+</body>
