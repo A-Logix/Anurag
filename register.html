@@ -1,3 +1,6 @@
+<!DOCTYPE html>
+<html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -5,120 +8,159 @@
 
     <link rel="stylesheet" href="css/style.css">
 </head>
+
 <body>
 
-<button id="themeToggle" class="theme-btn">🌙</button>
+    <!-- Theme Button -->
+    <button id="themeToggle" class="theme-btn">🌙</button>
 
-<header class="navbar">
+    <!-- Navbar -->
+    <header class="navbar">
 
-    <div class="logo">AS</div>
+        <div class="logo">AS</div>
 
-    <nav>
-        <a href="index.html">Home</a>
-        <a href="about.html">About</a>
-        <a href="projects.html">Projects</a>
-        <a href="resume.html">Resume</a>
-        <a href="register.html">Register</a>
-        <a href="contact.html">Contact</a>
-    </nav>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="projects.html">Projects</a>
+            <a href="resume.html">Resume</a>
+            <a href="register.html">Register</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+        </nav>
 
-</header>
+    </header>
 
-<section class="hero">
+    <!-- Hero -->
 
-    <div class="hero-content">
+    <section class="hero">
 
-        <span class="tag">📝 Join Us</span>
+        <div class="hero-content">
 
-        <h1>Registration Form</h1>
+            <span class="tag">📝 Join Us</span>
 
-        <p>
-            Fill out the form below to register.
-        </p>
+            <h1>Create Your Account</h1>
 
-    </div>
+            <p>
+                Register using your email to access your account.
+            </p>
 
-    <div class="hero-circle">
-        📝
-    </div>
+        </div>
 
-</section>
+        <div class="hero-circle">
+            👤
+        </div>
 
-<section class="section">
+    </section>
 
-    <div class="card">
+    <!-- Registration Form -->
 
-        <form id="registrationForm" class="contact-form">
+    <section class="section">
 
-            <input type="text"
-                placeholder="👤 Full Name"
-                required>
+        <div class="card">
 
-            <input type="email"
-                placeholder="📧 Email Address"
-                required>
+            <form id="registrationForm" class="contact-form">
 
-            <input type="password"
-                placeholder="🔒 Password"
-                required>
+                <input
+                    type="text"
+                    id="fullname"
+                    placeholder="👤 Full Name"
+                    required>
 
-            <input type="tel"
-                placeholder="📱 Phone Number">
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="📧 Email Address"
+                    required>
 
-            <input type="date">
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="🔒 Password"
+                    required>
 
-            <select>
-                <option>Select Course</option>
-                <option>Diploma</option>
-                <option>B.Tech</option>
-                <option>BCA</option>
-                <option>MCA</option>
-                <option>Web Development</option>
-            </select>
+                <input
+                    type="password"
+                    id="confirmPassword"
+                    placeholder="🔐 Confirm Password"
+                    required>
 
-            <textarea
-                rows="5"
-                placeholder="🏠 Address">
-            </textarea>
+                <input
+                    type="tel"
+                    id="phone"
+                    placeholder="📱 Phone Number">
 
-            <input type="file">
+                <input
+                    type="date"
+                    id="dob">
 
-            <label>
-                <input type="checkbox" required>
-                I agree to Terms & Conditions
-            </label>
+                <select id="course" required>
 
-            <button type="submit"
-                class="btn primary">
+                    <option value="">Select Course</option>
 
-                Register Now
+                    <option>Diploma</option>
 
-            </button>
+                    <option>B.Tech</option>
 
-        </form>
+                    <option>BCA</option>
 
-    </div>
+                    <option>MCA</option>
 
-</section>
+                    <option>Web Development</option>
 
-<footer>
-    © 2026 Anurag Sagar | Made with ❤️
+                </select>
+
+                <textarea
+                    id="address"
+                    rows="5"
+                    placeholder="🏠 Address"></textarea>
+
+                <label>
+
+                    <input
+                        type="checkbox"
+                        id="terms"
+                        required>
+
+                    I agree to the Terms & Conditions
+
+                </label>
+
+                <button
+                    id="registerBtn"
+                    type="submit"
+                    class="btn primary">
+
+                    Register Now
+
+                </button>
+
+                <p id="status"
+                    style="margin-top:15px;
+                    font-weight:bold;
+                    text-align:center;">
+                </p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <footer>
+    © 2026 A-Logix • Designed & Developed by <strong>Anurag Sagar</strong> | 🚀
 </footer>
 
-<script src="js/script.js"></script>
+    <!-- Theme Script -->
 
-<script>
-document
-.getElementById("registrationForm")
-.addEventListener("submit", function(e){
+    <script src="js/script.js"></script>
 
-    e.preventDefault();
+    
 
-    alert("✅ Registration Successful!");
+<script type="module" src="js/auth.js"></script>
 
-    this.reset();
-
-});
-</script>
+    <script type="module" src="js/register.js"></script>
 
 </body>
+
+</html>
