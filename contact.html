@@ -7,6 +7,10 @@
     <title>Contact | Anurag Sagar</title>
 
     <link rel="stylesheet" href="css/style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
 </head>
 
 <body>
@@ -28,6 +32,8 @@
 
     </header>
 
+    <!-- Hero -->
+
     <section class="hero">
 
         <div class="hero-content">
@@ -48,6 +54,8 @@
         </div>
 
     </section>
+
+    <!-- Contact Info -->
 
     <section class="section">
 
@@ -74,34 +82,47 @@
 
     </section>
 
+    <!-- Contact Form -->
+
     <section class="section">
 
         <h2>Send a Message</h2>
 
         <div class="card">
 
-            <form class="contact-form">
+            <form id="contact-form" class="contact-form">
 
-                <input type="text"
+                <input
+                    type="text"
+                    name="name"
                     placeholder="Your Name"
                     required>
 
-                <input type="email"
+                <input
+                    type="email"
+                    name="email"
                     placeholder="Your Email"
                     required>
 
-                <input type="text"
+                <input
+                    type="text"
+                    name="subject"
                     placeholder="Subject">
 
                 <textarea
+                    name="message"
                     rows="6"
                     placeholder="Write your message..."
                     required></textarea>
 
-                <button type="submit"
+                <button
+                    id="sendBtn"
+                    type="submit"
                     class="btn primary">
                     Send Message
                 </button>
+
+                <p id="status" style="margin-top:15px;font-weight:bold;"></p>
 
             </form>
 
@@ -109,101 +130,137 @@
 
     </section>
 
-    <!-- Font Awesome Icons -->
-<link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <!-- Social -->
 
-<section class="section">
+    <section class="section">
 
-    <h2>Connect With Me</h2>
+        <h2>Connect With Me</h2>
 
-    <div class="skills social-links">
+        <div class="skills social-links">
 
-        <!-- GitHub -->
-        <a href="https://github.com/A-Logix/Anurag"
-           target="_blank"
-           class="card social-card github">
-            <i class="fab fa-github"></i>
-            <span>GitHub</span>
-        </a>
+            <a href="https://github.com/A-Logix/Anurag"
+                target="_blank"
+                class="card social-card github">
+                <i class="fab fa-github"></i>
+                <span>GitHub</span>
+            </a>
 
-        <!-- LinkedIn -->
-        <a href="https://www.linkedin.com/in/anurag-sagar-527528418/"
-           target="_blank"
-           class="card social-card linkedin">
-            <i class="fab fa-linkedin"></i>
-            <span>LinkedIn</span>
-        </a>
+            <a href="https://www.linkedin.com/in/anurag-sagar-527528418/"
+                target="_blank"
+                class="card social-card linkedin">
+                <i class="fab fa-linkedin"></i>
+                <span>LinkedIn</span>
+            </a>
 
-        <!-- Instagram -->
-        <a href="https://www.instagram.com/_777_anurag?igsh=dTU2MHM1bHZucmt6"
-           target="_blank"
-           class="card social-card instagram">
-            <i class="fab fa-instagram"></i>
-            <span>Instagram</span>
-        </a>
+            <a href="https://www.instagram.com/_777_anurag?igsh=dTU2MHM1bHZucmt6"
+                target="_blank"
+                class="card social-card instagram">
+                <i class="fab fa-instagram"></i>
+                <span>Instagram</span>
+            </a>
 
-        <!-- YouTube -->
-        <a href="https://www.youtube.com/@silent.hustler-07"
-           target="_blank"
-           class="card social-card youtube">
-            <i class="fab fa-youtube"></i>
-            <span>YouTube</span>
-        </a>
+            <a href="https://www.youtube.com/@silent.hustler-07"
+                target="_blank"
+                class="card social-card youtube">
+                <i class="fab fa-youtube"></i>
+                <span>YouTube</span>
+            </a>
 
-        <!-- X (Twitter) -->
-        <a href="https://x.com/ANURAGSAGA0777"
-           target="_blank"
-           class="card social-card twitter">
-            <i class="fab fa-x-twitter"></i>
-            <span>X</span>
-        </a>
+            <a href="https://x.com/ANURAGSAGA0777"
+                target="_blank"
+                class="card social-card twitter">
+                <i class="fab fa-x-twitter"></i>
+                <span>X</span>
+            </a>
 
-        <!-- Facebook -->
-        <a href="https://facebook.com/"
-           target="_blank"
-           class="card social-card facebook">
-            <i class="fab fa-facebook"></i>
-            <span>Facebook</span>
-        </a>
+            <a href="https://facebook.com/"
+                target="_blank"
+                class="card social-card facebook">
+                <i class="fab fa-facebook"></i>
+                <span>Facebook</span>
+            </a>
 
-        <!-- Discord -->
-        <a href="https://discord.gg"
-           target="_blank"
-           class="card social-card discord">
-            <i class="fab fa-discord"></i>
-            <span>Discord</span>
-        </a>
+            <a href="https://discord.gg"
+                target="_blank"
+                class="card social-card discord">
+                <i class="fab fa-discord"></i>
+                <span>Discord</span>
+            </a>
 
-        <!-- Gmail -->
-        <a href="mailto:anuragsagar810229@gmail.com"
-           class="card social-card gmail">
-            <i class="fas fa-envelope"></i>
-            <span>Email</span>
-        </a>
+            <a href="mailto:anuragsagar810229@gmail.com"
+                class="card social-card gmail">
+                <i class="fas fa-envelope"></i>
+                <span>Email</span>
+            </a>
 
-    </div>
+        </div>
 
-</section>
+    </section>
 
     <footer>
         © 2026 Anurag Sagar | Made with ❤️
     </footer>
 
-    <script>
-        document.querySelector(".contact-form")
-        .addEventListener("submit", function(e) {
+    <!-- EmailJS -->
+<script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
 
-            e.preventDefault();
+<script>
+    emailjs.init({
+        publicKey: "d_i75X3V-sk2BezTZ"
+    });
 
-            alert("✅ Message Sent Successfully!");
+    const form = document.getElementById("contact-form");
+    const btn = document.getElementById("sendBtn");
+    const status = document.getElementById("status");
 
-            this.reset();
+    form.addEventListener("submit", function (e) {
+
+        e.preventDefault();
+
+        btn.disabled = true;
+        btn.innerHTML = "Sending...";
+
+        status.style.color = "#fff";
+        status.innerHTML = "Please wait...";
+
+        emailjs.sendForm(
+            "service_bj91kgm",
+            "template_4506gko",
+            this
+        )
+
+        .then(() => {
+
+            status.style.color = "#00ff88";
+            status.innerHTML = "✅ Message sent successfully!";
+
+            form.reset();
+
+        })
+
+        .catch((error) => {
+
+            console.error(error);
+
+            status.style.color = "#ff4d4d";
+            status.innerHTML = "❌ Failed to send message.";
+
+        })
+
+        .finally(() => {
+
+            btn.disabled = false;
+            btn.innerHTML = "Send Message";
 
         });
-    </script>
 
-    <script src="js/script.js"></script>
+    });
+
+</script>
+
+<script src="js/script.js"></script>
+
+    
 
 </body>
 
